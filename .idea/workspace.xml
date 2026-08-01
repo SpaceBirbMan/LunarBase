@@ -4,26 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ada6598a-03cc-41c4-8e0f-411157863799" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/LunarColony.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Application/CrashHandler.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Application/MicroService/InnerApp.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Application/MicroService/MainController.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Application/Module.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Application/Monolith/App.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Services/LogService.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Services/MessageService.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Services/ThreadService.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Services/TimerService.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestProject/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TestProject/unit1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Utils/Bases.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Utils/Decorators.py" afterDir="false" />
+    <list default="true" id="ada6598a-03cc-41c4-8e0f-411157863799" name="Changes" comment="Attempt 2">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Application/MicroService/InnerApp.py" beforeDir="false" afterPath="$PROJECT_DIR$/Application/IPC/Process.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Application/MicroService/MainController.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Application/Module.py" beforeDir="false" afterPath="$PROJECT_DIR$/Application/Module.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Application/Monolith/App.py" beforeDir="false" afterPath="$PROJECT_DIR$/Application/Monolith/App.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Services/LogService.py" beforeDir="false" afterPath="$PROJECT_DIR$/Services/LogService.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Services/MessageService.py" beforeDir="false" afterPath="$PROJECT_DIR$/Services/MessageService.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TestProject/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/TestProject/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TestProject/unit1.py" beforeDir="false" afterPath="$PROJECT_DIR$/TestProject/unit1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Utils/Decorators.py" beforeDir="false" afterPath="$PROJECT_DIR$/Utils/Decorators.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,25 +29,43 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;SpaceBirbMan&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/SpaceBirbMan/LunarBase.git&quot;,
+    &quot;accountId&quot;: &quot;9676cb8d-3014-4c10-ab2c-f8a851bc7787&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
   <component name="ProjectId" id="3GMHfDTVhX66QZswhWrTOlFJKXt" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python.Main.executor": "Run",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\FouRth\PycharmProjects\LunarColony\Utils" />
@@ -131,6 +140,42 @@
       <option name="presentableId" value="Default" />
       <updated>1783774619363</updated>
     </task>
+    <task id="LOCAL-00001" summary="Attempt 2">
+      <option name="closed" value="true" />
+      <created>1783788964260</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1783788964260</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="origin/main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Attempt 2" />
+    <option name="LAST_COMMIT_MESSAGE" value="Attempt 2" />
   </component>
 </project>

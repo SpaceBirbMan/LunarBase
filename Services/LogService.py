@@ -1,5 +1,4 @@
 from enum import Enum
-from Utils.Bases import LoggerBase
 
 class LogTypes(Enum):
     UNK = -1
@@ -7,26 +6,26 @@ class LogTypes(Enum):
     WARN = 1
     ERR = 2
 
-class Logger(LoggerBase):
+def log(message: str, log_type = LogTypes.INFO, name = ""):
 
-    def __init__(self): pass
+    if name != "": name = f"[{name}] "
+    match log_type:
+        case LogTypes.INFO:
+            print(f"[{log_type.name}] {name}{message}", flush=True)
+        case LogTypes.WARN:
+            print(f"[{log_type.name}] {name}{message}", flush=True)
+        case LogTypes.ERR:
+            print(f"[{log_type.name}] {name}{message}", flush=True)
+        case _:
+            print(f"[{LogTypes.UNK.name}] {name}{message}", flush=True)
 
-    def log(self, message: str, log_type = LogTypes.INFO):
-        match log_type:
-            case LogTypes.INFO:
-                print(f"[{log_type.name}] {message}")
-            case LogTypes.WARN:
-                print(f"[{log_type.name}] {message}")
-            case LogTypes.ERR:
-                print(f"[{log_type.name}] {message}")
-            case _:
-                print(f"[{log_type.UNK.name}] {message}")
+def info(message: str):
+    log(message, LogTypes.INFO)
 
-    def info(self, message: str):
-        self.log(message, LogTypes.INFO)
+def warn(message: str):
+    log(message, LogTypes.WARN)
 
-    def warn(self, message: str):
-        self.log(message, LogTypes.WARN)
+def err(message: str):
+    log(message, LogTypes.ERR)
 
-    def err(self, message: str):
-        self.log(message, LogTypes.ERR)
+def divider(): print("-------------------------------", flush=True)
